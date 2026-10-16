@@ -245,7 +245,7 @@
     "championsLeagues": 1
   },
   "robertocarlos": {
-    "name": "Roberto‏‏‎|Carlos",
+    "name": "Roberto|Carlos",
     "number": 6,
     "position": "LB",
     "clubs": [
@@ -1282,7 +1282,7 @@
     "number": 8,
     "position": "AM",
     "clubs": ["botafogorp", "corinthians", "fiorentina", "flamengo", "santos"],
-    "last": "botafogo",
+    "last": "botafogorp",
     "nationalTeam": "brazil",
     "retired": true
   },

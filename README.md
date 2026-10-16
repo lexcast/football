@@ -1,4 +1,5 @@
 # Football cards
+
 ![CI DEPLOY](https://github.com/lexcast/football/workflows/CI%20DEPLOY/badge.svg)
 
 See in action [here](https://lexcast.github.io/football/).
@@ -7,18 +8,26 @@ See in action [here](https://lexcast.github.io/football/).
 
 **NOTE: I DO NOT OWN ANY IMAGE ON THIS REPOSITORY**
 
-## Install
+## Stack
 
-Just clone it or download the repository, and run `yarn install`.
+React 19, Vite, Tailwind CSS 4, Vitest + Testing Library. Requires Node 22+.
 
-## Available Scripts
+## Scripts
 
-This project is a Create React App, and it has all of its scripts, plus two to run tailwindcss (generates the styles):
+| Command           | What it does                                  |
+| ----------------- | --------------------------------------------- |
+| `npm install`     | Install dependencies                          |
+| `npm run dev`     | Dev server at http://localhost:5173/football/ |
+| `npm run build`   | Production build into `dist/`                 |
+| `npm run preview` | Serve the production build                    |
+| `npm test`        | Tests in watch mode (`npm run test:run` once) |
+| `npm run lint`    | ESLint                                        |
+| `npm run format`  | Prettier                                      |
 
-### `yarn start:tw`
+## Adding a player
 
-Runs tailwindcss in the development mode.
-
-### `yarn build:tw`
-
-Runs tailwindcss in the production mode.<br />
+1. Add the player to `src/data/players.json` (and any new club to `src/data/clubs.json`).
+2. Add one photo per team in `public/images/players/<id>/<team>.png`, plus `retired.png`
+   if retired, and the signature in `public/images/signatures/<id>.png`
+   (or set `"signature": false`).
+3. Run `npm run test:run`: the data tests list any missing team, logo, photo or signature.

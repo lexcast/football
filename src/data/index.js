@@ -1,5 +1,5 @@
-import flags from "./flags";
-import clubs from "./clubs";
-import players from "./players";
+import flags from "./flags.json";
+import clubs from "./clubs.json";
+import players from "./players.json";
 
 export { flags, clubs, players };

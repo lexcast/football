@@ -53,7 +53,8 @@
     "brand": "adidas",
     "color1": "#FFFFFF",
     "color2": "#CAE6FF",
-    "isNational": true
+    "isNational": true,
+    "pattern": "stripes"
   },
   "germany": {
     "id": "germany",
@@ -117,7 +118,8 @@
     "brand": "nike",
     "color1": "#F40003",
     "color2": "#FFFFFF",
-    "isNational": true
+    "isNational": true,
+    "pattern": "checkered"
   },
   "nigeria": {
     "id": "nigeria",
@@ -293,7 +295,8 @@
     "brand": "puma",
     "color1": "#FFFFFF",
     "color2": "#FF2020",
-    "isNational": true
+    "isNational": true,
+    "pattern": "stripes"
   },
   "ukraine": {
     "id": "ukraine",
@@ -405,7 +408,8 @@
     "brand": "newbalance",
     "country": "portugal",
     "color1": "#003C71",
-    "color2": "#FFFFFF"
+    "color2": "#FFFFFF",
+    "pattern": "stripes"
   },
   "cannes": {
     "id": "cannes",
@@ -429,7 +433,8 @@
     "brand": "adidas",
     "country": "italy",
     "color1": "#000000",
-    "color2": "#FFFFFF"
+    "color2": "#FFFFFF",
+    "pattern": "stripes"
   },
   "cruzeiro": {
     "id": "cruzeiro",
@@ -445,7 +450,8 @@
     "brand": "umbro",
     "country": "netherlands",
     "color1": "#FE0003",
-    "color2": "#FFFFFF"
+    "color2": "#FFFFFF",
+    "pattern": "stripes"
   },
   "barcelona": {
     "id": "barcelona",
@@ -453,7 +459,8 @@
     "brand": "nike",
     "country": "spain",
     "color1": "#000080",
-    "color2": "#C10001"
+    "color2": "#C10001",
+    "pattern": "stripes"
   },
   "inter": {
     "id": "inter",
@@ -461,7 +468,8 @@
     "brand": "nike",
     "country": "italy",
     "color1": "#005FBF",
-    "color2": "#000000"
+    "color2": "#000000",
+    "pattern": "stripes"
   },
   "milan": {
     "id": "milan",
@@ -469,7 +477,8 @@
     "brand": "puma",
     "country": "italy",
     "color1": "#AD0020",
-    "color2": "#100001"
+    "color2": "#100001",
+    "pattern": "stripes"
   },
   "corinthians": {
     "id": "corinthians",
@@ -509,7 +518,8 @@
     "brand": "macron",
     "country": "portugal",
     "color1": "#058331",
-    "color2": "#FFFFFF"
+    "color2": "#FFFFFF",
+    "pattern": "hoops"
   },
   "manchesterunited": {
     "id": "manchesterunited",
@@ -533,7 +543,8 @@
     "brand": "nike",
     "country": "france",
     "color1": "#000040",
-    "color2": "#E50002"
+    "color2": "#E50002",
+    "pattern": "centerband"
   },
   "unam": {
     "id": "unam",
@@ -549,7 +560,8 @@
     "brand": "kappa",
     "country": "mexico",
     "color1": "#01267E",
-    "color2": "#E00002"
+    "color2": "#E00002",
+    "pattern": "stripes"
   },
   "chicago": {
     "id": "chicago",
@@ -581,7 +593,8 @@
     "brand": "umbro",
     "country": "mexico",
     "color1": "#FFFFFF",
-    "color2": "#0032A8"
+    "color2": "#0032A8",
+    "pattern": "sash"
   },
   "linz": {
     "id": "linz",
@@ -589,7 +602,8 @@
     "brand": "forzaask",
     "country": "austria",
     "color1": "#FFFFFF",
-    "color2": "#000000"
+    "color2": "#000000",
+    "pattern": "stripes"
   },
   "atleticomadrid": {
     "id": "atleticomadrid",
@@ -597,7 +611,8 @@
     "brand": "nike",
     "country": "spain",
     "color1": "#FE0003",
-    "color2": "#FFFFFF"
+    "color2": "#FFFFFF",
+    "pattern": "stripes"
   },
   "america": {
     "id": "america",
@@ -613,7 +628,8 @@
     "brand": "kelme",
     "country": "spain",
     "color1": "#FFFFFF",
-    "color2": "#F90004"
+    "color2": "#F90004",
+    "pattern": "sash"
   },
   "celaya": {
     "id": "celaya",
@@ -645,7 +661,8 @@
     "brand": "charly",
     "country": "mexico",
     "color1": "#FFFFFF",
-    "color2": "#FE0003"
+    "color2": "#FE0003",
+    "pattern": "stripes"
   },
   "realvalladolid": {
     "id": "realvalladolid",
@@ -669,7 +686,8 @@
     "brand": "charly",
     "country": "mexico",
     "color1": "#14926D",
-    "color2": "#FFFFFF"
+    "color2": "#FFFFFF",
+    "pattern": "halves"
   },
   "irapuato": {
     "id": "irapuato",
@@ -701,7 +719,8 @@
     "brand": "adidas",
     "country": "mexico",
     "color1": "#C20002",
-    "color2": "#010101"
+    "color2": "#010101",
+    "pattern": "halves"
   },
   "monaco": {
     "id": "monaco",
@@ -709,7 +728,8 @@
     "brand": "kappa",
     "country": "monaco",
     "color1": "#FE0003",
-    "color2": "#FFFFFF"
+    "color2": "#FFFFFF",
+    "pattern": "diagonal"
   },
   "newyork": {
     "id": "newyork",
@@ -757,7 +777,8 @@
     "brand": "nike",
     "country": "argentina",
     "color1": "#000050",
-    "color2": "#FFCC03"
+    "color2": "#FFCC03",
+    "pattern": "band"
   },
   "napoli": {
     "id": "napoli",
@@ -781,7 +802,8 @@
     "brand": "umbro",
     "country": "argentina",
     "color1": "#000000",
-    "color2": "#FE0404"
+    "color2": "#FE0404",
+    "pattern": "halves"
   },
   "karlsruher": {
     "id": "karlsruher",
@@ -813,7 +835,8 @@
     "brand": "nike",
     "country": "portugal",
     "color1": "#007600",
-    "color2": "#FFFFFF"
+    "color2": "#FFFFFF",
+    "pattern": "stripes"
   },
   "benfica": {
     "id": "benfica",
@@ -853,7 +876,8 @@
     "brand": "adidas",
     "country": "netherlands",
     "color1": "#FFFFFF",
-    "color2": "#FE0003"
+    "color2": "#FE0003",
+    "pattern": "centerband"
   },
   "aztecs": {
     "id": "aztecs",
@@ -877,7 +901,8 @@
     "brand": "macron",
     "country": "spain",
     "color1": "#0A1E97",
-    "color2": "#DB0002"
+    "color2": "#DB0002",
+    "pattern": "stripes"
   },
   "feyenoord": {
     "id": "feyenoord",
@@ -885,7 +910,8 @@
     "brand": "adidas",
     "country": "netherlands",
     "color1": "#FE0003",
-    "color2": "#FFFFFF"
+    "color2": "#FFFFFF",
+    "pattern": "halves"
   },
   "nancy": {
     "id": "nancy",
@@ -925,7 +951,8 @@
     "brand": "adidas",
     "country": "turkey",
     "color1": "#00005F",
-    "color2": "#FFEE03"
+    "color2": "#FFEE03",
+    "pattern": "stripes"
   },
   "anzhi": {
     "id": "anzhi",
@@ -957,7 +984,8 @@
     "brand": "adidas",
     "country": "argentina",
     "color1": "#FFFFFF",
-    "color2": "#FE0B0B"
+    "color2": "#FE0B0B",
+    "pattern": "sash"
   },
   "huracan": {
     "id": "huracan",
@@ -981,7 +1009,8 @@
     "brand": "kelme",
     "country": "spain",
     "color1": "#0040FF",
-    "color2": "#FFFFFF"
+    "color2": "#FFFFFF",
+    "pattern": "stripes"
   },
   "udinese": {
     "id": "udinese",
@@ -989,7 +1018,8 @@
     "brand": "macron",
     "country": "italy",
     "color1": "#FFFFFF",
-    "color2": "#000000"
+    "color2": "#000000",
+    "pattern": "stripes"
   },
   "mantova": {
     "id": "mantova",
@@ -1005,7 +1035,8 @@
     "brand": "puma",
     "country": "mexico",
     "color1": "#010101",
-    "color2": "#154FFB"
+    "color2": "#154FFB",
+    "pattern": "stripes"
   },
   "monterrey": {
     "id": "monterrey",
@@ -1013,7 +1044,8 @@
     "brand": "puma",
     "country": "mexico",
     "color1": "#020B3E",
-    "color2": "#FFFFFF"
+    "color2": "#FFFFFF",
+    "pattern": "stripes"
   },
   "chiapas": {
     "id": "chiapas",
@@ -1037,7 +1069,8 @@
     "brand": "puma",
     "country": "mexico",
     "color1": "#FE0003",
-    "color2": "#FFFFFF"
+    "color2": "#FFFFFF",
+    "pattern": "stripes"
   },
   "saopaulo": {
     "id": "saopaulo",
@@ -1045,7 +1078,8 @@
     "brand": "adidas",
     "country": "brazil",
     "color1": "#FFFFFF",
-    "color2": "#000000"
+    "color2": "#000000",
+    "pattern": "band"
   },
   "roma": {
     "id": "roma",
@@ -1061,7 +1095,8 @@
     "brand": "macron",
     "country": "spain",
     "color1": "#0030FF",
-    "color2": "#FFFFFF"
+    "color2": "#FFFFFF",
+    "pattern": "stripes"
   },
   "leverkusen": {
     "id": "leverkusen",
@@ -1085,7 +1120,8 @@
     "brand": "kappa",
     "country": "spain",
     "color1": "#007E00",
-    "color2": "#FFFFFF"
+    "color2": "#FFFFFF",
+    "pattern": "stripes"
   },
   "gremio": {
     "id": "gremio",
@@ -1093,7 +1129,8 @@
     "brand": "umbro",
     "country": "brazil",
     "color1": "#5EB3FF",
-    "color2": "#000000"
+    "color2": "#000000",
+    "pattern": "stripes"
   },
   "flamengo": {
     "id": "flamengo",
@@ -1101,7 +1138,8 @@
     "brand": "adidas",
     "country": "brazil",
     "color1": "#C80002",
-    "color2": "#000000"
+    "color2": "#000000",
+    "pattern": "hoops"
   },
   "atleticomineiro": {
     "id": "atleticomineiro",
@@ -1109,7 +1147,8 @@
     "brand": "lecoq",
     "country": "brazil",
     "color1": "#FFFFFF",
-    "color2": "#000000"
+    "color2": "#000000",
+    "pattern": "stripes"
   },
   "fluminense": {
     "id": "fluminense",
@@ -1117,7 +1156,8 @@
     "brand": "under",
     "country": "brazil",
     "color1": "#A00001",
-    "color2": "#006000"
+    "color2": "#006000",
+    "pattern": "stripes"
   },
   "fulham": {
     "id": "fulham",
@@ -1133,7 +1173,8 @@
     "brand": "adidas",
     "country": "turkey",
     "color1": "#FFFFFF",
-    "color2": "#000000"
+    "color2": "#000000",
+    "pattern": "stripes"
   },
   "southampton": {
     "id": "southampton",
@@ -1141,7 +1182,8 @@
     "brand": "under",
     "country": "england",
     "color1": "#FE0003",
-    "color2": "#000000"
+    "color2": "#000000",
+    "pattern": "stripes"
   },
   "tottenham": {
     "id": "tottenham",
@@ -1213,7 +1255,8 @@
     "brand": "macron",
     "country": "spain",
     "color1": "#FFFFFF",
-    "color2": "#0000FF"
+    "color2": "#0000FF",
+    "pattern": "stripes"
   },
   "losangeles": {
     "id": "losangeles",
@@ -1229,7 +1272,8 @@
     "brand": "puma",
     "country": "england",
     "color1": "#031060",
-    "color2": "#FFFFFF"
+    "color2": "#FFFFFF",
+    "pattern": "stripes"
   },
   "ajaccio": {
     "id": "ajaccio",
@@ -1245,7 +1289,8 @@
     "brand": "nike",
     "country": "spain",
     "color1": "#FFFFFF",
-    "color2": "#68AEFA"
+    "color2": "#68AEFA",
+    "pattern": "stripes"
   },
   "granada": {
     "id": "granada",
@@ -1269,7 +1314,8 @@
     "brand": "charly",
     "country": "mexico",
     "color1": "#05143B",
-    "color2": "#FFFFFF"
+    "color2": "#FFFFFF",
+    "pattern": "halves"
   },
   "twente": {
     "id": "twente",
@@ -1325,7 +1371,8 @@
     "brand": "joma",
     "country": "italy",
     "color1": "#005FF2",
-    "color2": "#000000"
+    "color2": "#000000",
+    "pattern": "stripes"
   },
   "villarreal": {
     "id": "villarreal",
@@ -1349,7 +1396,8 @@
     "brand": "joma",
     "country": "spain",
     "color1": "#0043FF",
-    "color2": "#FFFFFF"
+    "color2": "#FFFFFF",
+    "pattern": "stripes"
   },
   "realsaltlake": {
     "id": "realsaltlake",
@@ -1437,7 +1485,8 @@
     "brand": "macron",
     "country": "france",
     "color1": "#000000",
-    "color2": "#FE0003"
+    "color2": "#FE0003",
+    "pattern": "stripes"
   },
   "chivasusa": {
     "id": "chivasusa",
@@ -1445,7 +1494,8 @@
     "brand": "adidas",
     "country": "unitedstates",
     "color1": "#B81901",
-    "color2": "#FFFFFF"
+    "color2": "#FFFFFF",
+    "pattern": "stripes"
   },
   "zeljeznicar": {
     "id": "zeljeznicar",
@@ -1501,7 +1551,8 @@
     "brand": "jako",
     "country": "germany",
     "color1": "#FFFFFF",
-    "color2": "#FE0003"
+    "color2": "#FE0003",
+    "pattern": "band"
   },
   "everton": {
     "id": "everton",
@@ -1621,7 +1672,8 @@
     "brand": "adidas",
     "country": "switzerland",
     "color1": "#FE0003",
-    "color2": "#0000FF"
+    "color2": "#0000FF",
+    "pattern": "halves"
   },
   "chelsea": {
     "id": "chelsea",
@@ -1669,7 +1721,8 @@
     "brand": "nike",
     "country": "turkey",
     "color1": "#F29603",
-    "color2": "#8B1124"
+    "color2": "#8B1124",
+    "pattern": "halves"
   },
   "mallorca": {
     "id": "mallorca",
@@ -1733,7 +1786,8 @@
     "brand": "joma",
     "country": "portugal",
     "color1": "#FFDF03",
-    "color2": "#000000"
+    "color2": "#000000",
+    "pattern": "stripes"
   },
   "groningen": {
     "id": "groningen",
@@ -1749,7 +1803,8 @@
     "brand": "newbalance",
     "country": "scotland",
     "color1": "#FFFFFF",
-    "color2": "#009921"
+    "color2": "#009921",
+    "pattern": "hoops"
   },
   "tenerife": {
     "id": "tenerife",
@@ -1893,7 +1948,8 @@
     "brand": "nike",
     "country": "colombia",
     "color1": "#FFFFFF",
-    "color2": "#0D9148"
+    "color2": "#0D9148",
+    "pattern": "stripes"
   },
   "medellin": {
     "id": "medellin",
@@ -1925,7 +1981,8 @@
     "brand": "oto",
     "country": "colombia",
     "color1": "#E50811",
-    "color2": "#FDE703"
+    "color2": "#FDE703",
+    "pattern": "stripes"
   },
   "aucas": {
     "id": "aucas",
@@ -1948,7 +2005,8 @@
     "brand": "kappa",
     "country": "brazil",
     "color1": "#000000",
-    "color2": "#FFFFFF"
+    "color2": "#FFFFFF",
+    "pattern": "stripes"
   },
   "portuguesa": {
     "id": "portuguesa",
@@ -1964,7 +2022,8 @@
     "brand": "newbalance",
     "country": "colombia",
     "color1": "#FA0407",
-    "color2": "#FFFFFF"
+    "color2": "#FFFFFF",
+    "pattern": "stripes"
   },
   "olaria": {
     "id": "olaria",
@@ -1988,7 +2047,8 @@
     "brand": "kappa",
     "country": "brazil",
     "color1": "#FFFFFF",
-    "color2": "#FE0003"
+    "color2": "#FE0003",
+    "pattern": "stripes"
   },
   "vascodagama": {
     "id": "vascodagama",
@@ -1996,7 +2056,8 @@
     "brand": "diadora",
     "country": "brazil",
     "color1": "#000000",
-    "color2": "#FFFFFF"
+    "color2": "#FFFFFF",
+    "pattern": "sash"
   },
   "adelaide": {
     "id": "adelaide",
@@ -2051,7 +2112,8 @@
     "brand": "puma",
     "country": "england",
     "color1": "#000000",
-    "color2": "#FFFFFF"
+    "color2": "#FFFFFF",
+    "pattern": "stripes"
   },
   "stokecity": {
     "id": "stokecity",
@@ -2059,7 +2121,8 @@
     "brand": "macron",
     "country": "england",
     "color1": "#FFFFFF",
-    "color2": "#FE0003"
+    "color2": "#FE0003",
+    "pattern": "stripes"
   },
   "leyton": {
     "id": "leyton",
@@ -2115,7 +2178,8 @@
     "brand": "under",
     "country": "argentina",
     "color1": "#0000FF",
-    "color2": "#FFD703"
+    "color2": "#FFD703",
+    "pattern": "stripes"
   },
   "tokyo": {
     "id": "tokyo",
@@ -2147,7 +2211,8 @@
     "brand": "umbro",
     "country": "england",
     "color1": "#FFFFFF",
-    "color2": "#0077FF"
+    "color2": "#0077FF",
+    "pattern": "halves"
   },
   "birmingham": {
     "id": "birmingham",
@@ -2171,7 +2236,8 @@
     "brand": "adidas",
     "country": "england",
     "color1": "#FFFFFF",
-    "color2": "#FE0003"
+    "color2": "#FE0003",
+    "pattern": "stripes"
   },
   "padova": {
     "id": "padova",
@@ -2275,7 +2341,8 @@
     "brand": "errea",
     "country": "england",
     "color1": "#FFFFFF",
-    "color2": "#0030FF"
+    "color2": "#0030FF",
+    "pattern": "hoops"
   },
   "osaka": {
     "id": "osaka",
@@ -2347,7 +2414,8 @@
     "brand": "kappa",
     "country": "argentina",
     "color1": "#FFFFFF",
-    "color2": "#0096E9"
+    "color2": "#0096E9",
+    "pattern": "stripes"
   },
   "velezsarsfield": {
     "id": "velezsarsfield",
@@ -2531,7 +2599,8 @@
     "brand": "nike",
     "country": "germany",
     "color1": "#0303FF",
-    "color2": "#FFFFFF"
+    "color2": "#FFFFFF",
+    "pattern": "stripes"
   },
   "salzburg": {
     "id": "salzburg",
@@ -2547,7 +2616,8 @@
     "brand": "nike",
     "country": "spain",
     "color1": "#FE0003",
-    "color2": "#FFFFFF"
+    "color2": "#FFFFFF",
+    "pattern": "stripes"
   },
   "bilbao": {
     "id": "bilbao",
@@ -2555,7 +2625,8 @@
     "brand": "newbalance",
     "country": "spain",
     "color1": "#FE0003",
-    "color2": "#FFFFFF"
+    "color2": "#FFFFFF",
+    "pattern": "stripes"
   },
   "alaves": {
     "id": "alaves",
@@ -2563,7 +2634,8 @@
     "brand": "kelme",
     "country": "spain",
     "color1": "#0024C6",
-    "color2": "#FFFFFF"
+    "color2": "#FFFFFF",
+    "pattern": "stripes"
   },
   "lemans": {
     "id": "lemans",
@@ -2603,7 +2675,8 @@
     "brand": "joma",
     "country": "italy",
     "color1": "#0000FF",
-    "color2": "#FFFFFF"
+    "color2": "#FFFFFF",
+    "pattern": "band"
   },
   "antalyaspor": {
     "id": "antalyaspor",
@@ -2689,7 +2762,8 @@
     "brand": "adidas",
     "country": "greece",
     "color1": "#FFFFFF",
-    "color2": "#FE0200"
+    "color2": "#FE0200",
+    "pattern": "stripes"
   },
   "qingdao": {
     "id": "qingdao",
@@ -2705,7 +2779,8 @@
     "brand": "luanvi",
     "country": "uruguay",
     "color1": "#FFFFFF",
-    "color2": "#010101"
+    "color2": "#010101",
+    "pattern": "sash"
   },
   "palermo": {
     "id": "palermo",
@@ -2736,7 +2811,8 @@
     "brand": "saltarinrojo",
     "country": "paraguay",
     "color1": "#FFFF00",
-    "color2": "#000000"
+    "color2": "#000000",
+    "pattern": "stripes"
   },
   "sanlorenzo": {
     "id": "sanlorenzo",
@@ -2744,7 +2820,8 @@
     "brand": "nike",
     "country": "argentina",
     "color1": "#000040",
-    "color2": "#FF0000"
+    "color2": "#FF0000",
+    "pattern": "stripes"
   },
   "estrasburgo": {
     "id": "estrasburgo",
@@ -2760,7 +2837,8 @@
     "brand": "puma",
     "country": "uruguay",
     "color1": "#FFE517",
-    "color2": "#010101"
+    "color2": "#010101",
+    "pattern": "stripes"
   },
   "magdalena": {
     "id": "magdalena",
@@ -2800,7 +2878,8 @@
     "brand": "under",
     "country": "chile",
     "color1": "#FFFFFF",
-    "color2": "#164DFF"
+    "color2": "#164DFF",
+    "pattern": "band"
   },
   "olimpia": {
     "id": "olimpia",
@@ -2808,7 +2887,8 @@
     "brand": "adidas",
     "country": "paraguay",
     "color1": "#FFFFFF",
-    "color2": "#000000"
+    "color2": "#000000",
+    "pattern": "band"
   },
   "12octubre": {
     "id": "12octubre",
@@ -3232,7 +3312,8 @@
     "brand": "umbro",
     "country": "england",
     "color1": "#D10000",
-    "color2": "#000000"
+    "color2": "#000000",
+    "pattern": "stripes"
   },
   "queensland": {
     "id": "queensland",
@@ -3256,7 +3337,8 @@
     "brand": "umbro",
     "country": "england",
     "color1": "#FFFFFF",
-    "color2": "#0074D0"
+    "color2": "#0074D0",
+    "pattern": "stripes"
   },
   "torino": {
     "id": "torino",
@@ -3303,7 +3385,8 @@
     "brand": "puma",
     "country": "england",
     "color1": "#0000FF",
-    "color2": "#FF0005"
+    "color2": "#FF0005",
+    "pattern": "stripes"
   },
   "barnet": {
     "id": "barnet",
@@ -3407,7 +3490,8 @@
     "brand": "lotto",
     "country": "italy",
     "color1": "#FFFFFF",
-    "color2": "#F40000"
+    "color2": "#F40000",
+    "pattern": "stripes"
   },
   "bologna": {
     "id": "bologna",
@@ -3415,7 +3499,8 @@
     "brand": "macron",
     "country": "italy",
     "color1": "#00003E",
-    "color2": "#CF0E13"
+    "color2": "#CF0E13",
+    "pattern": "stripes"
   },
   "mechelen": {
     "id": "mechelen",
@@ -3423,7 +3508,8 @@
     "brand": "jartazi",
     "country": "belgium",
     "color1": "#FF0000",
-    "color2": "#FFFF00"
+    "color2": "#FFFF00",
+    "pattern": "stripes"
   },
   "lierse": {
     "id": "lierse",
@@ -3439,7 +3525,8 @@
     "brand": "macron",
     "country": "turkey",
     "color1": "#0092CE",
-    "color2": "#660000"
+    "color2": "#660000",
+    "pattern": "stripes"
   },
   "newengland": {
     "id": "newengland",
@@ -3510,7 +3597,8 @@
     "brand": "lecoq",
     "country": "argentina",
     "color1": "#FFFFFF",
-    "color2": "#000040"
+    "color2": "#000040",
+    "pattern": "band"
   },
   "platense": {
     "id": "platense",
@@ -3518,7 +3606,8 @@
     "brand": "kelme",
     "country": "argentina",
     "color1": "#FFFFFF",
-    "color2": "#3E2313"
+    "color2": "#3E2313",
+    "pattern": "band"
   },
   "unionespanola": {
     "id": "unionespanola",
@@ -3596,7 +3685,8 @@
     "brand": "puma",
     "country": "paraguay",
     "color1": "#FF0000",
-    "color2": "#000066"
+    "color2": "#000066",
+    "pattern": "stripes"
   },
   "genclerbirligi": {
     "id": "genclerbirligi",
@@ -3635,7 +3725,8 @@
     "title": "Doncaster Rovers FC",
     "country": "england",
     "color1": "#FF0000",
-    "color2": "#FFFFFF"
+    "color2": "#FFFFFF",
+    "pattern": "hoops"
   },
   "sabah": {
     "id": "sabah",
@@ -3715,7 +3806,8 @@
     "brand": "adidas",
     "country": "italy",
     "color1": "#D84646",
-    "color2": "#353B5F"
+    "color2": "#353B5F",
+    "pattern": "halves"
   },
   "sudamerica": {
     "id": "sudamerica",
