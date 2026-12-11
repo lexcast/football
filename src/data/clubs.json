@@ -3840,5 +3840,168 @@
     "country": "colombia",
     "color1": "#F03535",
     "color2": "#FFFFFF"
+  },
+  "avs": {
+    "id": "avs",
+    "title": "AVS",
+    "country": "portugal",
+    "color1": "#D2232A",
+    "color2": "#FFFFFF"
+  },
+  "aellimassol": {
+    "id": "aellimassol",
+    "title": "AEL Limassol",
+    "country": "cyprus",
+    "color1": "#FFD200",
+    "color2": "#0033A0"
+  },
+  "atleticodallas": {
+    "id": "atleticodallas",
+    "title": "Atlético Dallas",
+    "country": "unitedstates",
+    "color1": "#1C1C1C",
+    "color2": "#E1953B"
+  },
+  "alhilal": {
+    "id": "alhilal",
+    "title": "Al-Hilal",
+    "brand": "puma",
+    "country": "saudiarabia",
+    "color1": "#0F4FA8",
+    "color2": "#FFFFFF"
+  },
+  "sandiegofc": {
+    "id": "sandiegofc",
+    "title": "San Diego FC",
+    "brand": "adidas",
+    "country": "unitedstates",
+    "color1": "#0B1F3F",
+    "color2": "#FFFFFF"
+  },
+  "houston": {
+    "id": "houston",
+    "title": "Houston Dynamo",
+    "brand": "adidas",
+    "country": "unitedstates",
+    "color1": "#FF6B00",
+    "color2": "#101820"
+  },
+  "braga": {
+    "id": "braga",
+    "title": "Braga",
+    "country": "portugal",
+    "color1": "#E30613",
+    "color2": "#FFFFFF"
+  },
+  "juarez": {
+    "id": "juarez",
+    "title": "FC Juárez",
+    "brand": "joma",
+    "country": "mexico",
+    "color1": "#8DC63F",
+    "color2": "#000000"
+  },
+  "emirates": {
+    "id": "emirates",
+    "title": "Emirates Club",
+    "country": "unitedarabemirates",
+    "color1": "#E30613",
+    "color2": "#FFFFFF"
+  },
+  "tijuana": {
+    "id": "tijuana",
+    "title": "Tijuana",
+    "brand": "charly",
+    "country": "mexico",
+    "color1": "#D50032",
+    "color2": "#000000"
+  },
+  "intermiami": {
+    "id": "intermiami",
+    "title": "Inter Miami",
+    "brand": "adidas",
+    "country": "unitedstates",
+    "color1": "#F7B5CD",
+    "color2": "#231F20"
+  },
+  "girona": {
+    "id": "girona",
+    "title": "Girona",
+    "brand": "puma",
+    "country": "spain",
+    "color1": "#CE1126",
+    "color2": "#FFFFFF",
+    "pattern": "stripes"
+  },
+  "paok": {
+    "id": "paok",
+    "title": "PAOK",
+    "country": "greece",
+    "color1": "#000000",
+    "color2": "#FFFFFF",
+    "pattern": "stripes"
+  },
+  "sinttruiden": {
+    "id": "sinttruiden",
+    "title": "Sint-Truiden",
+    "country": "belgium",
+    "color1": "#FFE300",
+    "color2": "#0033A0"
+  },
+  "unionberlin": {
+    "id": "unionberlin",
+    "title": "Union Berlin",
+    "country": "germany",
+    "color1": "#EB1923",
+    "color2": "#FFFFFF"
+  },
+  "basaksehir": {
+    "id": "basaksehir",
+    "title": "İstanbul Başakşehir",
+    "country": "turkey",
+    "color1": "#F26522",
+    "color2": "#1B2C5B"
+  },
+  "alshabab": {
+    "id": "alshabab",
+    "title": "Al-Shabab",
+    "country": "saudiarabia",
+    "color1": "#FFFFFF",
+    "color2": "#000000"
+  },
+  "hajduk": {
+    "id": "hajduk",
+    "title": "Hajduk Split",
+    "country": "croatia",
+    "color1": "#FFFFFF",
+    "color2": "#0D2B6B"
+  },
+  "como": {
+    "id": "como",
+    "title": "Como",
+    "country": "italy",
+    "color1": "#0055A4",
+    "color2": "#FFFFFF"
+  },
+  "alqadsiah": {
+    "id": "alqadsiah",
+    "title": "Al-Qadsiah",
+    "country": "saudiarabia",
+    "color1": "#E30613",
+    "color2": "#FFD100"
+  },
+  "alahlisaudi": {
+    "id": "alahlisaudi",
+    "title": "Al-Ahli Saudi",
+    "country": "saudiarabia",
+    "color1": "#00853F",
+    "color2": "#FFFFFF"
+  },
+  "atleticosanluis": {
+    "id": "atleticosanluis",
+    "title": "Atlético San Luis",
+    "country": "mexico",
+    "color1": "#D0021B",
+    "color2": "#002B5C"
   }
 }

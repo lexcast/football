@@ -162,18 +162,24 @@
     "name": "Lionel Messi",
     "number": 10,
     "position": "RW",
-    "clubs": ["barcelona", "psg"],
+    "clubs": ["barcelona", "psg", "intermiami"],
     "nationalTeam": "argentina",
+    "worldCups": 1,
     "championsLeagues": 4
   },
   "cristianoronaldo": {
     "name": "Cristiano Ronaldo",
     "number": 7,
     "position": "LW",
-    "clubs": ["sporting", "manchesterunited", "realmadrid", "juventus"],
+    "clubs": [
+      "sporting",
+      "manchesterunited",
+      "realmadrid",
+      "juventus",
+      "alnassr"
+    ],
     "nationalTeam": "portugal",
-    "championsLeagues": 5,
-    "last": "manchesterunited"
+    "championsLeagues": 5
   },
   "oliverkahn": {
     "name": "Oliver Kahn",
@@ -190,8 +196,9 @@
     "position": "GK",
     "clubs": ["parma", "juventus", "psg"],
     "nationalTeam": "italy",
+    "retired": true,
     "worldCups": 1,
-    "last": "juventus"
+    "last": "parma"
   },
   "fabiocoentrao": {
     "name": "Fábio Coentrão",
@@ -207,7 +214,9 @@
       "sporting"
     ],
     "nationalTeam": "portugal",
-    "championsLeagues": 2
+    "retired": true,
+    "championsLeagues": 2,
+    "last": "rioave"
   },
   "franzbeckenbauer": {
     "name": "Franz Beckenbauer",
@@ -354,9 +363,11 @@
       "valencia",
       "leverkusen",
       "psv",
-      "realbetis"
+      "realbetis",
+      "leon"
     ],
-    "nationalTeam": "mexico"
+    "nationalTeam": "mexico",
+    "retired": true
   },
   "ronaldinho": {
     "name": "Ronaldinho",
@@ -398,9 +409,10 @@
     "name": "Gareth Bale",
     "number": 11,
     "position": "RW",
-    "clubs": ["southampton", "tottenham", "realmadrid"],
+    "clubs": ["southampton", "tottenham", "realmadrid", "losangeles"],
     "nationalTeam": "wales",
-    "championsLeagues": 4
+    "retired": true,
+    "championsLeagues": 5
   },
   "javierhernandez": {
     "name": "Javier Hernández",
@@ -413,7 +425,8 @@
       "leverkusen",
       "westham",
       "sevilla",
-      "galaxy"
+      "galaxy",
+      "atleticodallas"
     ],
     "nationalTeam": "mexico"
   },
@@ -424,15 +437,15 @@
     "clubs": ["schalke", "bayernmunich"],
     "nationalTeam": "germany",
     "worldCups": 1,
-    "championsLeagues": 1
+    "championsLeagues": 2
   },
   "karimbenzema": {
     "name": "Karim Benzema",
     "number": 9,
     "position": "CF",
-    "clubs": ["olympiquelyon", "realmadrid"],
+    "clubs": ["olympiquelyon", "realmadrid", "alittihad", "alhilal"],
     "nationalTeam": "france",
-    "championsLeagues": 4
+    "championsLeagues": 5
   },
   "fernandohierro": {
     "name": "Fernando Hierro",
@@ -455,49 +468,77 @@
       "realsociedad",
       "losangeles"
     ],
-    "nationalTeam": "mexico"
+    "nationalTeam": "mexico",
+    "retired": true
   },
   "guillermoochoa": {
     "name": "Guillermo Ochoa",
     "number": 13,
     "position": "GK",
-    "clubs": ["america", "ajaccio", "malaga", "granada", "standardliege"],
+    "clubs": [
+      "america",
+      "ajaccio",
+      "malaga",
+      "granada",
+      "standardliege",
+      "salernitana",
+      "avs",
+      "aellimassol"
+    ],
     "nationalTeam": "mexico",
-    "last": "america"
+    "retired": true
   },
   "rauljimenez": {
     "name": "Raúl Jiménez",
     "number": 9,
     "position": "CF",
-    "clubs": ["america", "atleticomadrid", "benfica", "wolverhampton"],
-    "nationalTeam": "mexico"
+    "clubs": [
+      "america",
+      "atleticomadrid",
+      "benfica",
+      "wolverhampton",
+      "fulham"
+    ],
+    "nationalTeam": "mexico",
+    "last": "wolverhampton"
   },
   "hirvinglozano": {
     "name": "Hirving Lozano",
     "number": 22,
     "position": "LW",
-    "clubs": ["pachuca", "psv", "napoli"],
+    "clubs": ["pachuca", "psv", "napoli", "sandiegofc", "galaxy"],
     "nationalTeam": "mexico"
   },
   "hectorherrera": {
     "name": "Héctor Herrera",
     "number": 16,
     "position": "CM",
-    "clubs": ["pachuca", "porto", "atleticomadrid"],
-    "nationalTeam": "mexico"
+    "clubs": ["pachuca", "porto", "atleticomadrid", "houston", "toluca"],
+    "nationalTeam": "mexico",
+    "last": "houston"
   },
   "jesuscorona": {
     "name": "Jesús Corona",
     "number": 17,
     "position": "RW",
-    "clubs": ["monterrey", "twente", "porto"],
-    "nationalTeam": "mexico"
+    "clubs": ["monterrey", "twente", "porto", "sevilla"],
+    "nationalTeam": "mexico",
+    "last": "monterrey"
   },
   "keylornavas": {
     "name": "Keylor Navas",
     "number": 1,
     "position": "GK",
-    "clubs": ["saprissa", "albacete", "levante", "realmadrid", "psg"],
+    "clubs": [
+      "saprissa",
+      "albacete",
+      "levante",
+      "realmadrid",
+      "psg",
+      "nottingham",
+      "newells",
+      "unam"
+    ],
     "nationalTeam": "costarica",
     "championsLeagues": 3
   },
@@ -512,9 +553,11 @@
       "psv",
       "roma",
       "realsociedad",
-      "algharafa"
+      "algharafa",
+      "monterrey"
     ],
-    "nationalTeam": "mexico"
+    "nationalTeam": "mexico",
+    "retired": true
   },
   "carlespuyol": {
     "name": "Carles Puyol",
@@ -540,13 +583,15 @@
       "villarreal",
       "monterrey"
     ],
-    "nationalTeam": "mexico"
+    "nationalTeam": "mexico",
+    "retired": true,
+    "last": "america"
   },
   "sergioramos": {
     "name": "Sergio Ramos",
     "number": 4,
     "position": "CB",
-    "clubs": ["sevilla", "realmadrid"],
+    "clubs": ["sevilla", "realmadrid", "psg", "monterrey"],
     "nationalTeam": "spain",
     "worldCups": 1,
     "championsLeagues": 4
@@ -555,28 +600,29 @@
     "name": "Erick Gutiérrez",
     "number": 15,
     "position": "CM",
-    "clubs": ["pachuca", "psv"],
+    "clubs": ["pachuca", "psv", "guadalajara", "toluca"],
     "nationalTeam": "mexico"
   },
   "diegolainez": {
     "name": "Diego Lainez",
     "number": 20,
     "position": "LW",
-    "clubs": ["america", "realbetis"],
+    "clubs": ["america", "realbetis", "braga", "uanl"],
     "nationalTeam": "mexico"
   },
   "edsonalvarez": {
     "name": "Edson Álvarez",
     "number": 4,
     "position": "CB",
-    "clubs": ["america", "ajax"],
-    "nationalTeam": "mexico"
+    "clubs": ["america", "ajax", "westham", "fenerbahce"],
+    "nationalTeam": "mexico",
+    "last": "westham"
   },
   "nestoraraujo": {
     "name": "Néstor Araújo",
     "number": 2,
     "position": "CB",
-    "clubs": ["cruzazul", "santoslaguna", "celtadevigo"],
+    "clubs": ["cruzazul", "santoslaguna", "celtadevigo", "america"],
     "nationalTeam": "mexico"
   },
   "diegoreyes": {
@@ -590,7 +636,8 @@
       "espanyol",
       "fenerbahce",
       "leganes",
-      "uanl"
+      "uanl",
+      "queretaro"
     ],
     "nationalTeam": "mexico"
   },
@@ -598,16 +645,33 @@
     "name": "Carlos Salcedo",
     "number": 3,
     "position": "CB",
-    "clubs": ["realsaltlake", "guadalajara", "fiorentina", "frankfurt", "uanl"],
+    "clubs": [
+      "realsaltlake",
+      "guadalajara",
+      "fiorentina",
+      "frankfurt",
+      "uanl",
+      "toronto",
+      "juarez",
+      "cruzazul",
+      "monterrey"
+    ],
     "nationalTeam": "mexico"
   },
   "lukamodric": {
     "name": "Luka Modrić",
     "number": 10,
     "position": "CM",
-    "clubs": ["mostar", "zapresic", "dinamozagreb", "tottenham", "realmadrid"],
+    "clubs": [
+      "mostar",
+      "zapresic",
+      "dinamozagreb",
+      "tottenham",
+      "realmadrid",
+      "milan"
+    ],
     "nationalTeam": "croatia",
-    "championsLeagues": 4
+    "championsLeagues": 6
   },
   "edwinvandersar": {
     "name": "Edwin van|der|Sar",
@@ -646,8 +710,9 @@
     "name": "Andrés Iniesta",
     "number": 6,
     "position": "CM",
-    "clubs": ["barcelona", "kobe"],
+    "clubs": ["barcelona", "kobe", "emirates"],
     "nationalTeam": "spain",
+    "retired": true,
     "worldCups": 1,
     "championsLeagues": 4
   },
@@ -655,7 +720,7 @@
     "name": "Hugo Lloris",
     "number": 1,
     "position": "GK",
-    "clubs": ["nice", "olympiquelyon", "tottenham"],
+    "clubs": ["nice", "olympiquelyon", "tottenham", "losangeles"],
     "nationalTeam": "france",
     "worldCups": 1
   },
@@ -681,7 +746,17 @@
     "name": "Edin Džeko",
     "number": 9,
     "position": "CF",
-    "clubs": ["zeljeznicar", "teplice", "wolfsburg", "manchestercity", "roma"],
+    "clubs": [
+      "zeljeznicar",
+      "teplice",
+      "wolfsburg",
+      "manchestercity",
+      "roma",
+      "inter",
+      "fenerbahce",
+      "fiorentina",
+      "schalke"
+    ],
     "nationalTeam": "bosnia"
   },
   "rusturecber": {
@@ -779,6 +854,7 @@
       "galaxy"
     ],
     "nationalTeam": "sweden",
+    "retired": true,
     "last": "milan"
   },
   "peterschmeichel": {
@@ -808,8 +884,9 @@
     "name": "José de Jesús Corona",
     "number": 1,
     "position": "GK",
-    "clubs": ["atlas", "tecos", "guadalajara", "cruzazul"],
-    "nationalTeam": "mexico"
+    "clubs": ["atlas", "tecos", "guadalajara", "cruzazul", "tijuana"],
+    "nationalTeam": "mexico",
+    "retired": true
   },
   "mohamedsalah": {
     "name": "Mohamed Salah",
@@ -821,7 +898,8 @@
       "chelsea",
       "fiorentina",
       "roma",
-      "liverpool"
+      "liverpool",
+      "trabzonspor"
     ],
     "nationalTeam": "egypt",
     "championsLeagues": 1
@@ -830,7 +908,7 @@
     "name": "David de|Gea",
     "number": 1,
     "position": "GK",
-    "clubs": ["atleticomadrid", "manchesterunited"],
+    "clubs": ["atleticomadrid", "manchesterunited", "fiorentina"],
     "nationalTeam": "spain"
   },
   "pacogento": {
@@ -854,7 +932,7 @@
     "name": "Kylian Mbappé",
     "number": 10,
     "position": "CF",
-    "clubs": ["monaco", "psg"],
+    "clubs": ["monaco", "psg", "realmadrid"],
     "nationalTeam": "france",
     "worldCups": 1
   },
@@ -892,22 +970,25 @@
       "galaxy",
       "america"
     ],
-    "nationalTeam": "mexico"
+    "nationalTeam": "mexico",
+    "retired": true
   },
   "neymar": {
     "name": "Neymar",
     "number": 10,
     "position": "LW",
-    "clubs": ["santos", "barcelona", "psg"],
+    "clubs": ["santos", "barcelona", "psg", "alhilal"],
     "nationalTeam": "brazil",
-    "championsLeagues": 1
+    "championsLeagues": 1,
+    "last": "santos"
   },
   "thibautcourtois": {
     "name": "Thibaut Courtois",
     "number": 13,
     "position": "GK",
     "clubs": ["genk", "atleticomadrid", "chelsea", "realmadrid"],
-    "nationalTeam": "belgium"
+    "nationalTeam": "belgium",
+    "championsLeagues": 2
   },
   "xabialonso": {
     "name": "Xabi|Alonso",
@@ -929,7 +1010,7 @@
     "name": "Jonathan dos|Santos",
     "number": 6,
     "position": "CM",
-    "clubs": ["barcelona", "villarreal", "galaxy"],
+    "clubs": ["barcelona", "villarreal", "galaxy", "america"],
     "nationalTeam": "mexico",
     "championsLeagues": 1
   },
@@ -937,8 +1018,9 @@
     "name": "Sergio Busquets",
     "number": 5,
     "position": "DM",
-    "clubs": ["barcelona"],
+    "clubs": ["barcelona", "intermiami"],
     "nationalTeam": "spain",
+    "retired": true,
     "worldCups": 1,
     "championsLeagues": 3
   },
@@ -978,10 +1060,10 @@
     "name": "Thomas Müller",
     "number": 13,
     "position": "SS",
-    "clubs": ["bayernmunich"],
+    "clubs": ["bayernmunich", "vancouver"],
     "nationalTeam": "germany",
     "worldCups": 1,
-    "championsLeagues": 1
+    "championsLeagues": 2
   },
   "janoblak": {
     "name": "Jan Oblak",
@@ -1071,14 +1153,15 @@
     "position": "CM",
     "clubs": ["bayernmunich", "leverkusen", "realmadrid"],
     "nationalTeam": "germany",
+    "retired": true,
     "worldCups": 1,
-    "championsLeagues": 4
+    "championsLeagues": 6
   },
   "marcandreterstegen": {
     "name": "Marc-André ter|Stegen",
     "number": 1,
     "position": "GK",
-    "clubs": ["monchengladbach", "barcelona"],
+    "clubs": ["monchengladbach", "barcelona", "girona", "ajax"],
     "nationalTeam": "germany",
     "championsLeagues": 1
   },
@@ -1118,7 +1201,16 @@
     "name": "Luis Suárez",
     "number": 9,
     "position": "CF",
-    "clubs": ["nacional", "groningen", "ajax", "liverpool", "barcelona"],
+    "clubs": [
+      "nacional",
+      "groningen",
+      "ajax",
+      "liverpool",
+      "barcelona",
+      "atleticomadrid",
+      "gremio",
+      "intermiami"
+    ],
     "nationalTeam": "uruguay",
     "championsLeagues": 1
   },
@@ -1145,7 +1237,8 @@
     "number": 2,
     "position": "CB",
     "clubs": ["atlas", "uanl"],
-    "nationalTeam": "mexico"
+    "nationalTeam": "mexico",
+    "retired": true
   },
   "thiagosilva": {
     "name": "Thiago Silva",
@@ -1157,9 +1250,12 @@
       "dynamomoscow",
       "fluminense",
       "milan",
-      "psg"
+      "psg",
+      "chelsea"
     ],
-    "nationalTeam": "brazil"
+    "nationalTeam": "brazil",
+    "championsLeagues": 1,
+    "last": "fluminense"
   },
   "fabienbarthez": {
     "name": "Fabien Barthez",
@@ -1197,16 +1293,27 @@
     "name": "Pablo Barrera",
     "number": 8,
     "position": "RW",
-    "clubs": ["unam", "westham", "realzaragoza", "cruzazul", "monterrey"],
-    "nationalTeam": "mexico"
+    "clubs": [
+      "unam",
+      "westham",
+      "realzaragoza",
+      "cruzazul",
+      "monterrey",
+      "atleticosanluis",
+      "queretaro"
+    ],
+    "nationalTeam": "mexico",
+    "retired": true
   },
   "marcelo": {
     "name": "Marcelo",
     "number": 12,
     "position": "LB",
-    "clubs": ["fluminense", "realmadrid"],
+    "clubs": ["fluminense", "realmadrid", "olympiakos"],
     "nationalTeam": "brazil",
-    "championsLeagues": 4
+    "retired": true,
+    "championsLeagues": 5,
+    "last": "fluminense"
   },
   "renehiguita": {
     "name": "René Higuita",
@@ -1251,7 +1358,8 @@
       "america",
       "guadalajara"
     ],
-    "nationalTeam": "mexico"
+    "nationalTeam": "mexico",
+    "retired": true
   },
   "garrincha": {
     "name": "Garrincha",
@@ -1319,8 +1427,9 @@
     "name": "Alfredo Talavera",
     "number": 1,
     "position": "GK",
-    "clubs": ["guadalajara", "uanl", "toluca"],
-    "nationalTeam": "mexico"
+    "clubs": ["guadalajara", "uanl", "toluca", "unam", "juarez"],
+    "nationalTeam": "mexico",
+    "retired": true
   },
   "moisesmunoz": {
     "name": "Moisés Muñoz",
@@ -1382,15 +1491,21 @@
     "name": "Harry Kane",
     "number": 10,
     "position": "CF",
-    "clubs": ["leyton", "tottenham", "millwall", "norwich", "leicester"],
-    "last": "tottenham",
+    "clubs": [
+      "leyton",
+      "tottenham",
+      "millwall",
+      "norwich",
+      "leicester",
+      "bayernmunich"
+    ],
     "nationalTeam": "england"
   },
   "christianpulisic": {
     "name": "Christian Pulisic",
     "number": 22,
     "position": "RW",
-    "clubs": ["dortmund", "chelsea"],
+    "clubs": ["dortmund", "chelsea", "milan"],
     "nationalTeam": "unitedstates",
     "championsLeagues": 1
   },
@@ -1418,7 +1533,8 @@
     "number": 1,
     "position": "GK",
     "clubs": ["newyork", "manchesterunited", "everton", "colorado", "memphis"],
-    "nationalTeam": "unitedstates"
+    "nationalTeam": "unitedstates",
+    "retired": true
   },
   "dwightyorke": {
     "name": "Dwight Yorke",
@@ -1486,14 +1602,24 @@
     "number": 10,
     "position": "LW",
     "clubs": ["lille", "chelsea", "realmadrid"],
-    "nationalTeam": "belgium"
+    "nationalTeam": "belgium",
+    "retired": true,
+    "championsLeagues": 1
   },
   "kevindebruyne": {
     "name": "Kevin De|Bruyne",
     "number": 7,
     "position": "AM",
-    "clubs": ["genk", "werderbremen", "chelsea", "wolfsburg", "manchestercity"],
-    "nationalTeam": "belgium"
+    "clubs": [
+      "genk",
+      "werderbremen",
+      "chelsea",
+      "wolfsburg",
+      "manchestercity",
+      "napoli"
+    ],
+    "nationalTeam": "belgium",
+    "championsLeagues": 1
   },
   "romelulukaku": {
     "name": "Romelu Lukaku",
@@ -1505,7 +1631,10 @@
       "westbromwich",
       "everton",
       "manchesterunited",
-      "inter"
+      "inter",
+      "roma",
+      "napoli",
+      "fenerbahce"
     ],
     "nationalTeam": "belgium",
     "championsLeagues": 1
@@ -1515,14 +1644,15 @@
     "number": 4,
     "position": "CB",
     "clubs": ["anderlecht", "hamburger", "manchestercity"],
-    "last": "anderlecht",
-    "nationalTeam": "belgium"
+    "nationalTeam": "belgium",
+    "retired": true,
+    "last": "anderlecht"
   },
   "antoinegriezmann": {
     "name": "Antoine Griezmann",
     "number": 7,
     "position": "LW",
-    "clubs": ["realsociedad", "atleticomadrid", "barcelona"],
+    "clubs": ["realsociedad", "atleticomadrid", "barcelona", "orlando"],
     "nationalTeam": "france",
     "worldCups": 1
   },
@@ -1571,7 +1701,7 @@
     "name": "Heung-min Son",
     "number": 7,
     "position": "LW",
-    "clubs": ["hamburger", "leverkusen", "tottenham"],
+    "clubs": ["hamburger", "leverkusen", "tottenham", "losangeles"],
     "nationalTeam": "southkorea"
   },
   "jisungpark": {
@@ -1593,9 +1723,12 @@
       "dortmund",
       "manchesterunited",
       "besiktas",
-      "realzaragoza"
+      "realzaragoza",
+      "paok",
+      "sinttruiden"
     ],
-    "nationalTeam": "japan"
+    "nationalTeam": "japan",
+    "last": "osaka"
   },
   "timcahill": {
     "name": "Tim Cahill",
@@ -1676,8 +1809,9 @@
     "name": "Sergio Agüero",
     "number": 10,
     "position": "CF",
-    "clubs": ["independiente", "atleticomadrid", "manchestercity"],
-    "nationalTeam": "argentina"
+    "clubs": ["independiente", "atleticomadrid", "manchestercity", "barcelona"],
+    "nationalTeam": "argentina",
+    "retired": true
   },
   "juanromanriquelme": {
     "name": "Juan Román Riquelme",
@@ -1794,8 +1928,16 @@
     "name": "Mesut Özil",
     "number": 10,
     "position": "AM",
-    "clubs": ["schalke", "werderbremen", "realmadrid", "arsenal"],
+    "clubs": [
+      "schalke",
+      "werderbremen",
+      "realmadrid",
+      "arsenal",
+      "fenerbahce",
+      "basaksehir"
+    ],
     "nationalTeam": "germany",
+    "retired": true,
     "worldCups": 1
   },
   "mariomandzukic": {
@@ -1810,9 +1952,11 @@
       "bayernmunich",
       "atleticomadrid",
       "juventus",
-      "alduhail"
+      "alduhail",
+      "milan"
     ],
     "nationalTeam": "croatia",
+    "retired": true,
     "championsLeagues": 1
   },
   "davorsuker": {
@@ -1836,8 +1980,9 @@
     "name": "Ivan Rakitić",
     "number": 7,
     "position": "CM",
-    "clubs": ["basel", "schalke", "sevilla", "barcelona"],
+    "clubs": ["basel", "schalke", "sevilla", "barcelona", "alshabab", "hajduk"],
     "nationalTeam": "croatia",
+    "retired": true,
     "championsLeagues": 1
   },
   "nikokovac": {
@@ -1895,8 +2040,9 @@
     "name": "Cesc Fàbregas",
     "number": 10,
     "position": "CM",
-    "clubs": ["arsenal", "barcelona", "chelsea", "monaco"],
+    "clubs": ["arsenal", "barcelona", "chelsea", "monaco", "como"],
     "nationalTeam": "spain",
+    "retired": true,
     "worldCups": 1
   },
   "didierdrogba": {
@@ -1956,6 +2102,7 @@
       "sabail"
     ],
     "nationalTeam": "ghana",
+    "retired": true,
     "championsLeagues": 1
   },
   "yayatoure": {
@@ -1973,13 +2120,22 @@
       "qingdao"
     ],
     "nationalTeam": "ivorycoast",
+    "retired": true,
     "championsLeagues": 1
   },
   "edinsoncavani": {
     "name": "Edinson Cavani",
     "number": 21,
     "position": "CF",
-    "clubs": ["danubio", "palermo", "napoli", "psg"],
+    "clubs": [
+      "danubio",
+      "palermo",
+      "napoli",
+      "psg",
+      "manchesterunited",
+      "valencia",
+      "bocajuniors"
+    ],
     "nationalTeam": "uruguay"
   },
   "radamelfalcao": {
@@ -1994,7 +2150,9 @@
       "monaco",
       "manchesterunited",
       "chelsea",
-      "galatasaray"
+      "galatasaray",
+      "rayovallecano",
+      "millonarios"
     ],
     "nationalTeam": "colombia"
   },
@@ -2089,8 +2247,17 @@
     "name": "Robert Lewandowski",
     "number": 9,
     "position": "CF",
-    "clubs": ["legia", "znicz", "lech", "dortmund", "bayernmunich"],
-    "nationalTeam": "poland"
+    "clubs": [
+      "legia",
+      "znicz",
+      "lech",
+      "dortmund",
+      "bayernmunich",
+      "barcelona",
+      "chicago"
+    ],
+    "nationalTeam": "poland",
+    "championsLeagues": 1
   },
   "hristostoichkov": {
     "name": "Hristo Stoichkov",
@@ -2156,8 +2323,14 @@
     "name": "Loris Karius",
     "number": 1,
     "position": "GK",
-    "clubs": ["mainz", "liverpool", "besiktas"],
-    "last": "liverpool",
+    "clubs": [
+      "mainz",
+      "liverpool",
+      "besiktas",
+      "unionberlin",
+      "newcastle",
+      "schalke"
+    ],
     "nationalTeam": "germany"
   },
   "luisrobertoalveszague": {
@@ -2208,7 +2381,8 @@
       "phoenix",
       "udeg"
     ],
-    "nationalTeam": "mexico"
+    "nationalTeam": "mexico",
+    "retired": true
   },
   "gabrielbatistuta": {
     "name": "Gabriel Batistuta",
@@ -2239,17 +2413,27 @@
       "juventus",
       "shanghai"
     ],
-    "last": "bocajuniors",
     "nationalTeam": "argentina",
-    "championsLeagues": 1
+    "retired": true,
+    "championsLeagues": 1,
+    "last": "bocajuniors"
   },
   "angeldimaria": {
     "name": "Ángel Di|María",
     "number": 11,
     "position": "RW",
-    "clubs": ["rosario", "benfica", "realmadrid", "manchesterunited", "psg"],
+    "clubs": [
+      "rosario",
+      "benfica",
+      "realmadrid",
+      "manchesterunited",
+      "psg",
+      "juventus"
+    ],
     "nationalTeam": "argentina",
-    "championsLeagues": 1
+    "worldCups": 1,
+    "championsLeagues": 1,
+    "last": "rosario"
   },
   "gonzalohiguain": {
     "name": "Gonzalo Higuaín",
@@ -2261,10 +2445,11 @@
       "napoli",
       "juventus",
       "milan",
-      "chelsea"
+      "chelsea",
+      "intermiami"
     ],
-    "last": "juventus",
-    "nationalTeam": "argentina"
+    "nationalTeam": "argentina",
+    "retired": true
   },
   "claudiotaffarel": {
     "name": "Cláudio Taffarel",
@@ -2330,8 +2515,17 @@
     "name": "Dani Alves",
     "number": 2,
     "position": "RB",
-    "clubs": ["bahia", "sevilla", "barcelona", "juventus", "psg", "saopaulo"],
+    "clubs": [
+      "bahia",
+      "sevilla",
+      "barcelona",
+      "juventus",
+      "psg",
+      "saopaulo",
+      "unam"
+    ],
     "nationalTeam": "brazil",
+    "retired": true,
     "championsLeagues": 3
   },
   "franckribery": {
@@ -2346,9 +2540,11 @@
       "galatasaray",
       "olympiquedemarseille",
       "bayernmunich",
-      "fiorentina"
+      "fiorentina",
+      "salernitana"
     ],
     "nationalTeam": "france",
+    "retired": true,
     "championsLeagues": 1
   },
   "raymondkopa": {
@@ -2470,8 +2666,9 @@
     "name": "Erling Haaland",
     "number": 23,
     "position": "CF",
-    "clubs": ["bryne", "molde", "salzburg", "dortmund"],
-    "nationalTeam": "norway"
+    "clubs": ["bryne", "molde", "salzburg", "dortmund", "manchestercity"],
+    "nationalTeam": "norway",
+    "championsLeagues": 1
   },
   "edgardavids": {
     "name": "Edgar Davids",
@@ -2540,8 +2737,9 @@
     "position": "CB",
     "clubs": ["manchesterunited", "realzaragoza", "barcelona"],
     "nationalTeam": "spain",
-    "championsLeagues": 4,
-    "worldCups": 1
+    "retired": true,
+    "worldCups": 1,
+    "championsLeagues": 4
   },
   "fernandotorres": {
     "name": "Fernando Torres",
@@ -2699,7 +2897,8 @@
       "roma",
       "toronto"
     ],
-    "nationalTeam": "unitedstates"
+    "nationalTeam": "unitedstates",
+    "retired": true
   },
   "bradfriedel": {
     "name": "Brad Friedel",
@@ -2789,8 +2988,9 @@
     "position": "CB",
     "clubs": ["maritimo", "porto", "realmadrid", "besiktas"],
     "nationalTeam": "portugal",
-    "last": "porto",
-    "championsLeagues": 3
+    "retired": true,
+    "championsLeagues": 3,
+    "last": "porto"
   },
   "fernandomorientes": {
     "name": "Fernando Morientes",
@@ -2897,7 +3097,14 @@
     "name": "Sadio Mané",
     "number": 10,
     "position": "LW",
-    "clubs": ["metz", "salzburg", "southampton", "liverpool"],
+    "clubs": [
+      "metz",
+      "salzburg",
+      "southampton",
+      "liverpool",
+      "bayernmunich",
+      "alnassr"
+    ],
     "nationalTeam": "senegal",
     "championsLeagues": 1
   },
@@ -2932,7 +3139,12 @@
       "monaco",
       "saintetienne",
       "dortmund",
-      "arsenal"
+      "arsenal",
+      "barcelona",
+      "chelsea",
+      "olympiquedemarseille",
+      "alqadsiah",
+      "deportivocoruna"
     ],
     "nationalTeam": "gabon"
   },
@@ -2940,14 +3152,15 @@
     "name": "Riyad Mahrez",
     "number": 26,
     "position": "RW",
-    "clubs": ["lehavre", "leicester", "manchestercity"],
-    "nationalTeam": "algeria"
+    "clubs": ["lehavre", "leicester", "manchestercity", "alahlisaudi"],
+    "nationalTeam": "algeria",
+    "championsLeagues": 1
   },
   "kalidoukoulibaly": {
     "name": "Kalidou Koulibaly",
     "number": 26,
     "position": "CB",
-    "clubs": ["metz", "genk", "napoli"],
+    "clubs": ["metz", "genk", "napoli", "chelsea", "alhilal"],
     "nationalTeam": "senegal"
   },
   "diegoforlan": {
